@@ -16,5 +16,5 @@ An AI-driven recipe and meal planning app built with React, Vite, and the Gemini
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/IzzyKyle/Dorm-Dinners.git](https://github.com/IzzyKyle/Dorm-Dinners.git)
+   git clone https://github.com/IzzyKyle/Dorm-Dinners.git
    cd Dorm-Dinners
